@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/profile-banner.svg" width="100%" alt="Seyed Hadi | Developer profile banner">
+<img src="https://raw.githubusercontent.com/sadat113/sadat113/main/assets/profile-banner.svg" width="100%" alt="Seyed Hadi | Developer profile banner">
 
 <br/>
 
@@ -37,7 +37,7 @@ I like projects that combine engineering with real-world utility: mobile applica
 - 🤝 **Collaboration:** open to useful projects, thoughtful feedback, and learning with other developers.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/terminal-card.svg" width="100%" alt="Developer terminal card">
+  <img src="https://raw.githubusercontent.com/sadat113/sadat113/main/assets/terminal-card.svg" width="100%" alt="Developer terminal card">
 </div>
 
 ---
@@ -84,10 +84,10 @@ I like projects that combine engineering with real-world utility: mobile applica
       <a href="https://github.com/sadat113/telegram-video-downloader-bot">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/sadat113/free-config-genrator">🧩 Free Config Generator</a></h3>
-      <p>A lightweight automation experiment for periodically generating configuration outputs.</p>
-      <p><sub><b>Focus:</b> Automation · Configuration tooling</sub></p>
-      <a href="https://github.com/sadat113/free-config-genrator">Explore repository →</a>
+      <h3><a href="https://github.com/sadat113/MasterHttpRelayVPN-RUST">🦀 MasterHttpRelayVPN-RUST <small>(fork)</small></a></h3>
+      <p>A Rust port of an existing HTTP relay project, with CLI and desktop tooling. The README credits the original author and implementation.</p>
+      <p><sub><b>Stack:</b> Rust · HTTP · SOCKS5 · Desktop UI</sub></p>
+      <a href="https://github.com/sadat113/MasterHttpRelayVPN-RUST">Explore fork →</a>
     </td>
   </tr>
 </table>
@@ -136,5 +136,5 @@ Interested in software, systems, AI tools, or building something useful? Have a 
   <br/>
   <i>“The best way to learn is to build, break, understand, and build better.”</i>
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/profile-footer.svg" width="100%" alt="End of profile">
+  <img src="https://raw.githubusercontent.com/sadat113/sadat113/main/assets/profile-footer.svg" width="100%" alt="End of profile">
 </div>
