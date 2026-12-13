@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="86" viewBox="0 0 1100 86" role="img" aria-labelledby="t d">
+<title id="t">Keep building</title><desc id="d">A simple neon footer divider.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#37D8FF"/><stop offset=".5" stop-color="#7E84FF"/><stop offset="1" stop-color="#C27CFF"/></linearGradient></defs>
+<path d="M0 43H390M710 43H1100" stroke="url(#g)" stroke-width="2" opacity=".65"/>
+<rect x="472" y="14" width="156" height="58" rx="18" fill="#10182E" stroke="url(#g)" stroke-width="2"/>
+<text x="550" y="49" text-anchor="middle" fill="#E6ECFF" font-family="Consolas,monospace" font-size="18">sadat113</text>
+<circle cx="390" cy="43" r="4" fill="#55DFFF"/><circle cx="710" cy="43" r="4" fill="#B97CFF"/>
+</svg>
