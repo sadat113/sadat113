@@ -1,113 +1,140 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/saayedh/saayedh/main/assets/profile-banner.svg" alt="Seyed Hadi — Software Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/profile-banner.svg" width="100%" alt="Seyed Hadi | Developer profile banner">
 
 <br/>
 
-<a href="https://github.com/saayedh">
-  <img src="https://img.shields.io/badge/GitHub-saayedh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<a href="https://github.com/sadat113">
+  <img src="https://img.shields.io/badge/GitHub-sadat113-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub username">
 </a>
-<a href="https://github.com/saayedh?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-Projects-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Projects">
+<a href="https://github.com/sadat113?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-635BFF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+</a>
+<a href="https://github.com/sadat113?tab=followers">
+  <img src="https://img.shields.io/github/followers/sadat113?style=for-the-badge&logo=github&label=Followers" alt="Followers">
 </a>
 
 ### Computer Science Student · Software Developer
 
-*Building practical software, exploring systems, and turning ideas into working projects.*
+**Learn deeply. Build boldly. Iterate relentlessly.**
+
+[About](#about) · [Tech Stack](#tech-stack) · [Featured Builds](#featured-builds) · [GitHub Stats](#github-stats) · [Connect](#connect)
 
 </div>
 
 ---
 
+<a id="about"></a>
 ## About me
 
-Hi, I'm **Seyed Hadi** — a Computer Science student interested in building useful software and understanding how systems work beneath the surface.
+Hey! I'm **Seyed Hadi**, a Computer Science student who enjoys building software and exploring the systems behind it.
 
-My current interests include application development, automation, AI-powered tools, networking, and privacy-aware software design. I enjoy moving between the product experience and the engineering underneath it: architecture, APIs, integrations, and deployment.
+I like projects that combine engineering with real-world utility: mobile applications, AI-assisted workflows, automation, backend services, networking, and privacy-aware system design. I enjoy learning by building, testing ideas, and improving them step by step.
 
-- 🔭 Exploring: software engineering, AI tooling, automation, and distributed systems.
-- 🧪 Building: mobile apps, Telegram tools, and backend experiments.
-- 🧠 Learning: algorithms, system design, security fundamentals, and reliable software practices.
-- 🌍 Open to: thoughtful collaboration, useful open-source projects, and learning from other builders.
+- 🧠 **Currently exploring:** software architecture, AI tooling, automation, and distributed systems.
+- 🛠️ **Building:** mobile apps, Telegram tools, and backend experiments.
+- 🔍 **Interested in:** clean architecture, practical security, developer experience, and reliable software.
+- 🤝 **Collaboration:** open to useful projects, thoughtful feedback, and learning with other developers.
 
----
-
-## Technology toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,dart,flutter,kotlin,nodejs,cloudflare,git,github,linux&perline=6" alt="Technologies" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Automation-6E40C9?style=flat-square" alt="Automation">
-  <img src="https://img.shields.io/badge/Focus-AI%20Tooling-0A7EA4?style=flat-square" alt="AI tooling">
-  <img src="https://img.shields.io/badge/Focus-Mobile%20Development-02569B?style=flat-square" alt="Mobile development">
-  <img src="https://img.shields.io/badge/Focus-Networking-238636?style=flat-square" alt="Networking">
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/terminal-card.svg" width="100%" alt="Developer terminal card">
+</div>
 
 ---
 
-## Selected projects
+<a id="tech-stack"></a>
+## ⚡ Tech stack & tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,typescript,javascript,dart,flutter,kotlin,nodejs,cloudflare,git,github,linux&perline=6" alt="Technology icons">
+</p>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Building-AI%20%26%20Automation-7C3AED?style=flat-square" alt="AI and automation">
+  <img src="https://img.shields.io/badge/Building-Mobile%20Apps-0284C7?style=flat-square" alt="Mobile applications">
+  <img src="https://img.shields.io/badge/Exploring-Systems%20%26%20Networking-0F766E?style=flat-square" alt="Systems and networking">
+  <img src="https://img.shields.io/badge/Focused%20on-Continuous%20Learning-475569?style=flat-square" alt="Continuous learning">
+</div>
+
+---
+
+<a id="featured-builds"></a>
+## 🚀 Featured builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saayedh/SecretPlay">🔐 SecretPlay</a></h3>
-      <p>A privacy-focused Android communication prototype with a game-inspired interface, encrypted messaging concepts, WebRTC voice, and Cloudflare / local relay components.</p>
-      <p><sub>Flutter · Kotlin · TypeScript · Cloudflare · WebRTC</sub></p>
+      <h3><a href="https://github.com/sadat113/SecretPlay">🔐 SecretPlay</a></h3>
+      <p>A privacy-focused Android communication prototype combining a game-inspired interface, encrypted messaging concepts, WebRTC voice, and cloud / local relay components.</p>
+      <p><sub><b>Stack:</b> Flutter · Kotlin · TypeScript · Cloudflare · WebRTC</sub></p>
+      <a href="https://github.com/sadat113/SecretPlay">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saayedh/telegram-video-downloader-bot">🎬 SnapiVidBot</a></h3>
-      <p>A Telegram media-processing bot with a Python download runner and a separate Cloudflare Workers webhook implementation.</p>
-      <p><sub>Python · yt-dlp · FFmpeg · Telegram Bot API · Workers</sub></p>
+      <h3><a href="https://github.com/sadat113/SecretChat">💬 SecretChat</a></h3>
+      <p>A two-device messaging experiment exploring session-based communication, relay architecture, Android integration, and security engineering.</p>
+      <p><sub><b>Stack:</b> Flutter · Rust · TypeScript · WebRTC</sub></p>
+      <a href="https://github.com/sadat113/SecretChat">Explore repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saayedh/SecretChat">💬 SecretChat</a></h3>
-      <p>An evolving two-device messaging project exploring session-based communication, relay architecture, and mobile integration.</p>
-      <p><sub>Flutter · Rust · TypeScript · WebRTC</sub></p>
+      <h3><a href="https://github.com/sadat113/telegram-video-downloader-bot">🎬 SnapiVidBot</a></h3>
+      <p>A bilingual Telegram media-processing project with a Python runner and a separate Cloudflare Workers webhook implementation.</p>
+      <p><sub><b>Stack:</b> Python · yt-dlp · FFmpeg · Telegram Bot API · Workers</sub></p>
+      <a href="https://github.com/sadat113/telegram-video-downloader-bot">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saayedh/free-config-genrator">🧩 Free Config Generator</a></h3>
-      <p>A small automation experiment that periodically generates configuration outputs.</p>
-      <p><sub>Automation · Configuration tooling</sub></p>
+      <h3><a href="https://github.com/sadat113/free-config-genrator">🧩 Free Config Generator</a></h3>
+      <p>A lightweight automation experiment for periodically generating configuration outputs.</p>
+      <p><sub><b>Focus:</b> Automation · Configuration tooling</sub></p>
+      <a href="https://github.com/sadat113/free-config-genrator">Explore repository →</a>
     </td>
   </tr>
 </table>
 
-> Some repositories are experiments or works in progress. Project documentation is the source of truth for current functionality and verification status.
+> These are personal experiments and works in progress. Check each repository's documentation for the current implementation and verification status.
 
 ---
 
-## GitHub at a glance
+<a id="github-stats"></a>
+## 📈 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saayedh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=saayedh&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sadat113&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadat113&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages">
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saayedh&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sadat113&theme=tokyonight&hide_border=true" alt="Contribution streak">
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sadat113&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph">
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sadat113&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies">
 </div>
 
 ---
 
-## Connect & collaborate
+<a id="connect"></a>
+## 🤝 Connect
 
-I'm always interested in exchanging ideas, learning from other developers, and collaborating on projects that solve real problems.
-
-<p align="center">
-  <a href="https://github.com/saayedh">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub">
-  </a>
-  <a href="https://github.com/saayedh?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Browse-238636?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories">
-  </a>
-</p>
+Interested in software, systems, AI tools, or building something useful? Have a look through my repositories and feel free to open a discussion or issue on a project.
 
 <div align="center">
+  <a href="https://github.com/sadat113">
+    <img src="https://img.shields.io/badge/Follow%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub">
+  </a>
+  <a href="https://github.com/sadat113?tab=repositories">
+    <img src="https://img.shields.io/badge/Browse-Projects-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Browse projects">
+  </a>
+</div>
 
-*Stay curious. Build deliberately. Keep improving.*
-
+<div align="center">
+  <br/>
+  <i>“The best way to learn is to build, break, understand, and build better.”</i>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/sadat113/saayedh/main/assets/profile-footer.svg" width="100%" alt="End of profile">
 </div>
