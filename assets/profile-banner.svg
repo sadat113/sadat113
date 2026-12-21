@@ -2,41 +2,26 @@
 <title id="title">Seyed Hadi — Developer</title>
 <desc id="desc">Minimal dark developer banner with green accents and a subtle terminal motif.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#0b1110"/>
-    <stop offset="1" stop-color="#111d18"/>
-  </linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#86efac"/>
-    <stop offset="1" stop-color="#22c55e"/>
-  </linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-    <path d="M36 0H0V36" fill="none" stroke="#a7f3d0" stroke-opacity=".055"/>
-  </pattern>
-  <radialGradient id="glow">
-    <stop stop-color="#22c55e" stop-opacity=".16"/>
-    <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
-  </radialGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1110"/><stop offset="1" stop-color="#111d18"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#86efac"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a7f3d0" stroke-opacity=".055"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#22c55e" stop-opacity=".16"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
 <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
 <ellipse cx="980" cy="170" rx="270" ry="220" fill="url(#glow)"/>
 <g opacity=".65" fill="none" stroke="#4ade80" stroke-width="1.5">
   <path d="M790 70h120l30 30h170M830 260h90l34-34h156M1040 54v48l-28 28v48"/>
-  <circle cx="910" cy="70" r="4" fill="#86efac"/>
-  <circle cx="1140" cy="100" r="4" fill="#86efac"/>
-  <circle cx="954" cy="226" r="4" fill="#86efac"/>
+  <circle cx="910" cy="70" r="4" fill="#86efac"/><circle cx="1140" cy="100" r="4" fill="#86efac"/><circle cx="954" cy="226" r="4" fill="#86efac"/>
 </g>
 <g transform="translate(920 92)">
   <rect width="150" height="150" rx="22" fill="#0c1711" stroke="#4ade80" stroke-opacity=".75" stroke-width="1.5"/>
   <path d="M38 57l23 18-23 18M77 94h38" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M24 119h102" stroke="#284535" stroke-width="2"/>
-  <circle cx="29" cy="25" r="4" fill="#f87171"/>
-  <circle cx="44" cy="25" r="4" fill="#fbbf24"/>
-  <circle cx="59" cy="25" r="4" fill="#4ade80"/>
+  <circle cx="29" cy="25" r="4" fill="#f87171"/><circle cx="44" cy="25" r="4" fill="#fbbf24"/><circle cx="59" cy="25" r="4" fill="#4ade80"/>
 </g>
 <text x="66" y="82" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="4">SOFTWARE · SYSTEMS · CURIOSITY</text>
-<text x="62" y="164" fill="#f0fdf4" font-family="Segoe UI,Arial,sans-serif" font-size=" sixty" font-size="62" font-weight="750">SEYED HADI</text>
+<text x="62" y="164" fill="#f0fdf4" font-family="Segoe UI,Arial,sans-serif" font-size="62" font-weight="750">SEYED HADI</text>
 <rect x="66" y="188" width="300" height="3" rx="2" fill="url(#accent)"/>
 <text x="66" y="236" fill="#cbd5d1" font-family="Segoe UI,Arial,sans-serif" font-size="24">Computer Science Student &amp; Developer</text>
 <text x="66" y="286" fill="#86efac" font-family="Consolas,monospace" font-size="16">$ learn · build · improve</text>
